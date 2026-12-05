@@ -1,0 +1,5 @@
+Microsoft Visual C++ Runtime (x64)
+
+msvcp140.dll, vcruntime140.dll and vcruntime140_1.dll are Microsoft runtime components copied from the Microsoft.VC143.CRT redistributable directory of Visual Studio 2022.
+Copyright Microsoft Corporation.
+These components are not covered by the FreeGLUT or sound-effect licenses.

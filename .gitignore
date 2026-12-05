@@ -1,0 +1,37 @@
+# Personal player data.
+progress.save
+progress.save.tmp
+
+# Generated builds and captures.
+/build/
+/build-*/
+/qa_*/
+/screenshots/
+/Debug/
+/Release/
+/intermediate/
+/x64/
+*.dir/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+
+# IDE state and CMake generated projects (regenerate after cloning).
+.vs/
+.idea/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.sln
+*.vcxproj*
+/Makefile
+/config.h
+/freeglut.pc
+/freeglut.rc
+/third_party/freeglut/FreeGLUT/
+/VALIDATION.txt
+
+# Local authoring artifacts.
+/tmp/
+/output/
