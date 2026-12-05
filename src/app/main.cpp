@@ -86,6 +86,8 @@ void updateCameraInput(float dt) {
 }
 
 void timer(int) {
+    // Window-close events can leave a queued timer after the GL window is gone.
+    if (glutGetWindow() == 0) return;
     int now = glutGet(GLUT_ELAPSED_TIME);
     float dt = (now - g_lastTimeMs) / 1000.0f;
     g_lastTimeMs = now;

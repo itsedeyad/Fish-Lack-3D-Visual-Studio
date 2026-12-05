@@ -73,7 +73,7 @@ Solution and project files are generated from **CMakeLists.txt** and are intenti
 
 ## Verification
 
-Both **Debug | x64** and **Release | x64** builds were verified with Visual Studio 2022. An external validation harness passed **170 gameplay/input/render checks with 0 failures**, plus save round-trip and removed-F12 checks. Development bots, automated capture, benchmark code, and F12 capture are excluded from the application.
+Both **Debug | x64** and **Release | x64** builds were verified with Visual Studio 2022. An external validation harness passed **170 gameplay/input/render checks with 0 failures**, plus save round-trip and removed-F12 checks. A clean checkout rebuilt successfully, and the extracted Windows package passed startup, save creation, and normal window-close checks. Development bots, automated capture, benchmark code, and F12 capture are excluded from the application.
 
 ## Saved Progress
 
